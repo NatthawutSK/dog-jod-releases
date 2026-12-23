@@ -6,7 +6,9 @@
 
 [![Download APK](https://img.shields.io/github/v/release/NatthawutSK/dog-jod-releases?label=Download%20APK&style=for-the-badge&logo=android&logoColor=white&color=3DDC84)](https://github.com/NatthawutSK/dog-jod-releases/releases/latest)
 
-https://github.com/user-attachments/assets/8b13c764-b999-4e64-9877-34a25b5bf2ac
+https://github.com/user-attachments/assets/7b071c64-6c8c-42a7-a92f-a4bc76e48a32
+
+<sub>เพลง: <a href="https://incompetech.com">"Got Funk"</a> โดย Kevin MacLeod (incompetech.com) ตัดต่อและปรับช้าลง 2% ใช้ตามสัญญาอนุญาต <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub>
 
 </div>
 
